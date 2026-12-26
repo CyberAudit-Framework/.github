@@ -28,25 +28,7 @@ A monitoring and coordination component responsible for supervising agents, dete
 
 Repository: [supervisor](https://github.com/CyberAudit-Framework/supervisor)
 
-## Architecture
 
-```text
-             AI Agents
-                 |
-             Buzz Relay
-                 |
-             Supervisor
-                 |
-       +---------+---------+
-       |                   |
-   MCP Server            Chrono
-       |                   |
-   Kali Linux          Timestamps
-       |
-   Audit Tools
-       |
-   Evidence & Results
-```
 
 ## Technologies
 
